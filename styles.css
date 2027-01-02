@@ -1956,6 +1956,174 @@ html[dir="ltr"] .hero-watermark {
   right: -80px;
 }
 
+/* ---------- قسم شعارات الشركاء الرسمي (Official White Partner Cards) ---------- */
+.partners-showcase {
+  margin-top: 0;
+}
+
+.partner-logos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.partner-logo-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.5rem 1.6rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.partner-logo-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3.5px;
+  background: var(--blue-700);
+}
+
+.partner-logo-card.pl-green::before { background: var(--green-600); }
+.partner-logo-card.pl-orange::before { background: var(--orange-500); }
+
+.partner-logo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.partner-logo-frame {
+  height: 112px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partner-logo-frame img {
+  max-height: 108px;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.partner-logo-card h3 {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--ink-900);
+  line-height: 1.45;
+}
+
+.partner-logo-card p {
+  margin: 0.2rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.local-partners-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.local-partner-pill {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.95rem 1.15rem;
+  text-align: center;
+}
+
+.local-partner-pill strong {
+  display: block;
+  font-size: 0.92rem;
+  color: var(--ink-900);
+}
+
+.local-partner-pill span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
+/* ---------- بطاقة الصورة الجماعية الكاملة للمنخرطين والأعضاء ---------- */
+.family-photo-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin-top: 2.8rem;
+}
+
+.family-photo-trigger {
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 0;
+  background: var(--ink-950);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.family-photo-trigger img {
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  object-fit: cover;
+  object-position: center 45%;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.family-photo-trigger:hover img {
+  transform: scale(1.02);
+}
+
+.family-photo-bar {
+  padding: 1.25rem 1.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  border-top: 3px solid var(--orange-500);
+  background: var(--white);
+}
+
+.family-photo-bar h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--ink-900);
+}
+
+.family-photo-bar p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  .partner-logos-grid,
+  .local-partners-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 html[dir="ltr"] .back-top {
   left: auto;
   right: 1.4rem;

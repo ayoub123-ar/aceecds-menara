@@ -89,7 +89,7 @@
           </p>
           <div class="hero-actions">
             <a href="#program" class="btn btn-orange" data-i18n="hero_btn_program">اكتشف برنامج الموسم</a>
-            <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-glass" data-i18n="hero_btn_pdf">تصفح كتاب الحصيلة (PDF)</a>
+            <a href="assets/docs/aceecds-book-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-glass" data-i18n="hero_btn_pdf">تصفح كتاب الحصيلة (PDF)</a>
           </div>
         </div>
 
@@ -253,13 +253,74 @@
           </div>
         </div>
 
-        <div class="partners-strip">
-          <div class="partners-label" data-i18n="partners_lbl">الشركاء والمؤسسات المتعاونة</div>
-          <div class="partners-row">
-            <div class="partner-chip" data-i18n-html="partner1">مؤسسة دار الشباب الضحى<small>أبواب مراكش • المدير: السيد يوسف عامر</small></div>
-            <div class="partner-chip" data-i18n-html="partner2">العرض الوطني لتنشيط مؤسسات الشباب<small>المملكة المغربية</small></div>
-            <div class="partner-chip" data-i18n-html="partner3">مدرسة المنظر الجميل<small>شراكة تربوية وتنشيطية — مراكش</small></div>
-            <div class="partner-chip" data-i18n-html="partner4">دار الأطفال باب أغمات<small>مبادرة وتضامن اجتماعي — مراكش</small></div>
+        <div class="family-photo-card reveal" id="members-photo">
+          <button type="button" class="family-photo-trigger" id="open-family-photo" aria-label="تكبير الصورة الجماعية لمنخرطي وأعضاء الجمعية">
+            <img src="assets/photos/hero_group_real.jpg" alt="صورة جماعية لمنخرطي وأعضاء وأطر جمعية الإبداعات فرع المنارة مراكش" />
+          </button>
+          <div class="family-photo-bar">
+            <div>
+              <h3 data-i18n="fam_title">صورة جماعية لمنخرطي وأعضاء وأطر الجمعية</h3>
+              <p data-i18n="fam_desc">أسرة جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية (A.C.E.E.C.D.S) — فرع المنارة مراكش بمقر دار الشباب الضحى.</p>
+            </div>
+            <span class="badge badge-science" data-i18n="fam_badge">موسم 2026 / 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم شعارات الشركاء الرسميين (White Showcase Band) -->
+    <section class="section" id="partners">
+      <div class="container reveal">
+        <div class="section-head center">
+          <span class="eyebrow" data-i18n="partners_eyebrow">الثقة والتعاون المؤسساتي</span>
+          <h2 class="section-title" data-i18n="partners_title">الشركاء والمؤسسات الداعمة</h2>
+          <p class="section-desc" data-i18n="partners_desc">نعتز بشراكتنا مع المؤسسات الوطنية والجمعوية الرائدة في مجالات الشباب والتربية والتخييم والتنمية الاجتماعية.</p>
+        </div>
+
+        <div class="partner-logos-grid">
+          <article class="partner-logo-card">
+            <div class="partner-logo-frame">
+              <img src="assets/partners/ministry_youth.png" alt="وزارة الشباب والثقافة والرياضة — المملكة المغربية" />
+            </div>
+            <div>
+              <h3 data-i18n="pl1_t">وزارة الشباب والثقافة والرياضة</h3>
+              <p data-i18n="pl1_s">المملكة المغربية • قطاع الشباب</p>
+            </div>
+          </article>
+
+          <article class="partner-logo-card pl-orange">
+            <div class="partner-logo-frame">
+              <img src="assets/partners/ministry_education.png" alt="وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل" />
+            </div>
+            <div>
+              <h3 data-i18n="pl2_t">وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل</h3>
+              <p data-i18n="pl2_s">المملكة المغربية • التعاون التربوي</p>
+            </div>
+          </article>
+
+          <article class="partner-logo-card pl-green">
+            <div class="partner-logo-frame">
+              <img src="assets/partners/fncv.png" alt="الجامعة الوطنية للتخييم F.N.C.V" />
+            </div>
+            <div>
+              <h3 data-i18n="pl3_t">الجامعة الوطنية للتخييم</h3>
+              <p data-i18n="pl3_s">F.N.C.V • التخييم والتأطير التربوي</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="local-partners-row">
+          <div class="local-partner-pill" data-i18n-html="partner1">
+            <strong>مؤسسة دار الشباب الضحى</strong>
+            <span>أبواب مراكش • المدير: السيد يوسف عامر</span>
+          </div>
+          <div class="local-partner-pill" data-i18n-html="partner3">
+            <strong>مدرسة المنظر الجميل</strong>
+            <span>شراكة تربوية وتنشيطية — مراكش</span>
+          </div>
+          <div class="local-partner-pill" data-i18n-html="partner4">
+            <strong>دار الأطفال باب أغمات</strong>
+            <span>مبادرة وتضامن اجتماعي — مراكش</span>
           </div>
         </div>
       </div>
@@ -310,12 +371,12 @@
             وثيقة مرجعية مصوّرة من 34 صفحة تجمع تسعة وعشرين نشاطاً ميدانياً تربوياً، وثقافياً، وفنياً، وعلمياً، وتضامنياً، وتكوينياً لفرع المنارة مراكش برسم الموسم الدراسي 2026/2027، مرفقة بالملحق الأسبوعي للتدريب ورعاية المواهب.
           </p>
           <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
-            <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange" data-i18n="book_btn_dl">تحميل الكتاب الكامل (PDF)</a>
+            <a href="assets/docs/aceecds-book-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange" data-i18n="book_btn_dl">تحميل الكتاب الكامل (PDF)</a>
             <a href="#gallery" class="btn btn-glass" data-i18n="book_btn_gal">تصفح معرض الصور</a>
           </div>
         </div>
 
-        <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="book-cover" aria-label="فتح كتاب منارة الإبداع بصيغة PDF">
+        <a href="assets/docs/aceecds-book-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="book-cover" aria-label="فتح كتاب منارة الإبداع بصيغة PDF">
           <small style="border-top:none;border-bottom:1px solid var(--border);padding:0 0 0.5rem;">A.C.E.E.C.D.S • 2026 / 2027</small>
           <div>
             <img src="assets/logo.png" alt="شعار جمعية الإبداعات" width="108" height="108" style="margin:0 auto;" />
@@ -540,7 +601,7 @@
           <ul class="footer-links">
             <li><a href="#clubs" data-i18n="nav_clubs">الأندية الأسبوعية</a></li>
             <li><a href="#gallery" data-i18n="nav_gallery">معرض الصور</a></li>
-            <li><a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" data-i18n="ft_pdf">كتاب «منارة الإبداع» (PDF)</a></li>
+            <li><a href="assets/docs/aceecds-book-2026-2027.pdf" target="_blank" rel="noopener noreferrer" data-i18n="ft_pdf">كتاب «منارة الإبداع» (PDF)</a></li>
             <li><a href="#contact" data-i18n="nav_cta">انضم إلينا / تواصل معنا</a></li>
           </ul>
         </div>
@@ -579,7 +640,7 @@
         <p id="act-modal-meta" style="font-size:0.86rem;font-weight:600;color:var(--blue-700);margin-bottom:0.65rem;"></p>
         <p id="act-modal-desc"></p>
         <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1.25rem;">
-          <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange btn-sm">تصفح الكتاب الرسمي (PDF)</a>
+          <a href="assets/docs/aceecds-book-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange btn-sm">تصفح الكتاب الرسمي (PDF)</a>
           <a href="#contact" class="btn btn-outline btn-sm" id="act-modal-join">تواصل أو تطوع</a>
         </div>
       </div>

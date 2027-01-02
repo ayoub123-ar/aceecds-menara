@@ -58,10 +58,22 @@
       mem5_role: "مستشار(ة) ومنسق(ة) الأنشطة",
       mem5_desc: "تنشيط اللجان الوظيفية ومواكبة الأندية والورشات الأسبوعية.",
       partners_lbl: "الشركاء والمؤسسات المتعاونة",
-      partner1: "مؤسسة دار الشباب الضحى<small>أبواب مراكش • المدير: السيد يوسف عامر</small>",
-      partner2: "العرض الوطني لتنشيط مؤسسات الشباب<small>المملكة المغربية</small>",
-      partner3: "مدرسة المنظر الجميل<small>شراكة تربوية وتنشيطية — مراكش</small>",
-      partner4: "دار الأطفال باب أغمات<small>مبادرة وتضامن اجتماعي — مراكش</small>",
+      partners_eyebrow: "الثقة والتعاون المؤسساتي",
+      partners_title: "الشركاء والمؤسسات الداعمة",
+      partners_desc: "نعتز بشراكتنا مع المؤسسات الوطنية والجمعوية الرائدة في مجالات الشباب والتربية والتخييم والتنمية الاجتماعية.",
+      fam_title: "صورة جماعية لمنخرطي وأعضاء وأطر الجمعية",
+      fam_desc: "أسرة جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية (A.C.E.E.C.D.S) — فرع المنارة مراكش بمقر دار الشباب الضحى.",
+      fam_badge: "موسم 2026 / 2027",
+      pl1_t: "وزارة الشباب والثقافة والرياضة",
+      pl1_s: "المملكة المغربية • قطاع الشباب",
+      pl2_t: "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل",
+      pl2_s: "المملكة المغربية • التعاون التربوي",
+      pl3_t: "الجامعة الوطنية للتخييم",
+      pl3_s: "F.N.C.V • التخييم والتأطير التربوي",
+      partner1: "<strong>مؤسسة دار الشباب الضحى</strong><span>أبواب مراكش • المدير: السيد يوسف عامر</span>",
+      partner2: "<strong>العرض الوطني لتنشيط مؤسسات الشباب</strong><span>المملكة المغربية</span>",
+      partner3: "<strong>مدرسة المنظر الجميل</strong><span>شراكة تربوية وتنشيطية — مراكش</span>",
+      partner4: "<strong>دار الأطفال باب أغمات</strong><span>مبادرة وتضامن اجتماعي — مراكش</span>",
       prog_eyebrow: "الحصيلة والبرمجة الميدانية",
       prog_title: "برنامج موسم 2026/2027",
       prog_desc: "استعرض جميع محطات الموسم مصنفة حسب المجالات، مع إمكانية البحث الفوري وفتح تفاصيل كل نشاط.",
@@ -175,10 +187,22 @@
       mem5_role: "Conseiller(ère) & Coordinateur(trice)",
       mem5_desc: "Animation des commissions et suivi des clubs hebdomadaires.",
       partners_lbl: "Partenaires & Institutions associées",
-      partner1: "Dar Chabab Doha<small>Abwab Marrakech • Directeur : M. Youssef Amer</small>",
-      partner2: "Offre Nationale d'Animation<small>Royaume du Maroc</small>",
-      partner3: "École Al Mandar Al Jamil<small>Partenariat éducatif — Marrakech</small>",
-      partner4: "Dar Al Atfal Bab Aghmat<small>Action solidaire — Marrakech</small>",
+      partners_eyebrow: "Confiance & coopération institutionnelle",
+      partners_title: "Partenaires & Institutions partenaires",
+      partners_desc: "Nous sommes fiers de collaborer avec des institutions nationales et associatives engagées pour la jeunesse, l'éducation et le camping éducatif.",
+      fam_title: "Photo collective des adhérents, membres et cadres",
+      fam_desc: "La famille de l'ACEECDS — Section Ménara Marrakech à Dar Chabab Doha (Abwab Marrakech).",
+      fam_badge: "Saison 2026 / 2027",
+      pl1_t: "Ministère de la Jeunesse, de la Culture et des Sports",
+      pl1_s: "Royaume du Maroc • Département Jeunesse",
+      pl2_t: "Ministère de l'Éducation Nationale, du Préscolaire et de la Formation Professionnelle",
+      pl2_s: "Royaume du Maroc • Coopération éducative",
+      pl3_t: "Fédération Nationale des Colonies de Vacances",
+      pl3_s: "F.N.C.V • Colonies & encadrement éducatif",
+      partner1: "<strong>Dar Chabab Doha</strong><span>Abwab Marrakech • Directeur : M. Youssef Amer</span>",
+      partner2: "<strong>Offre Nationale d'Animation</strong><span>Royaume du Maroc</span>",
+      partner3: "<strong>École Al Mandar Al Jamil</strong><span>Partenariat éducatif — Marrakech</span>",
+      partner4: "<strong>Dar Al Atfal Bab Aghmat</strong><span>Action solidaire — Marrakech</span>",
       prog_eyebrow: "Bilan & Programmation terrain",
       prog_title: "Programme saison 2026/2027",
       prog_desc: "Explorez toutes les activités par thématique avec recherche instantanée et fiche détaillée.",
@@ -624,6 +648,14 @@
   }
 
   lightboxClose?.addEventListener("click", closeLightbox);
+  document.getElementById("open-family-photo")?.addEventListener("click", () => {
+    activeGalleryFilter = "all";
+    document.querySelectorAll("[data-gallery-filter]").forEach((b) => {
+      b.classList.toggle("active", b.dataset.galleryFilter === "all");
+    });
+    renderGallery();
+    openLightbox(0);
+  });
   lightboxPrev?.addEventListener("click", () => showLightboxItem(currentIndex - 1));
   lightboxNext?.addEventListener("click", () => showLightboxItem(currentIndex + 1));
   lightbox?.addEventListener("click", (e) => {
