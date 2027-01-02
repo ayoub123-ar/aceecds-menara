@@ -33,13 +33,14 @@
   <div class="utility-bar">
     <div class="container utility-inner">
       <div class="utility-group">
-        <span class="utility-tag">المملكة المغربية • مراكش</span>
-        <span>📍 دار الشباب الضحى (أبواب مراكش)</span>
-        <span>رقم التسجيل الرسمي: 22515</span>
+        <img src="assets/morocco_emblem.png" alt="شعار المملكة المغربية" class="utility-emblem" width="24" height="26" />
+        <span class="utility-tag" data-i18n="util_kingdom">المملكة المغربية • مراكش</span>
+        <span data-i18n="util_hq">📍 دار الشباب الضحى (أبواب مراكش)</span>
+        <span data-i18n="util_reg">رقم التسجيل: 22515</span>
       </div>
       <div class="utility-group">
-        <span>العرض الوطني لتنشيط مؤسسات الشباب • موسم 2026/2027</span>
-        <a href="https://www.facebook.com/ACEECDSMarrakech" target="_blank" rel="noopener noreferrer">فيسبوك: ACEECDSMarrakech</a>
+        <span data-i18n="util_framework">العرض الوطني لتنشيط مؤسسات الشباب • 2026/2027</span>
+        <a href="https://www.facebook.com/ACEECDSMarrakech" target="_blank" rel="noopener noreferrer">ACEECDSMarrakech</a>
       </div>
     </div>
   </div>
@@ -50,8 +51,8 @@
       <a href="#home" class="brand" aria-label="العودة إلى الرئيسية">
         <img src="assets/logo.png" alt="شعار جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية" class="brand-logo" width="50" height="50" />
         <span class="brand-copy">
-          <span class="brand-name">جمعية الإبداعات</span>
-          <span class="brand-sub">فرع المنارة مراكش • A.C.E.E.C.D.S</span>
+          <span class="brand-name" data-i18n="brand_name">جمعية الإبداعات</span>
+          <span class="brand-sub" data-i18n="brand_sub">فرع المنارة مراكش • A.C.E.E.C.D.S</span>
         </span>
       </a>
 
@@ -60,44 +61,49 @@
       </button>
 
       <nav class="nav-links" id="nav-links" aria-label="التنقل الرئيسي">
-        <a href="#home" class="active">الرئيسية</a>
-        <a href="#about">عن الجمعية</a>
-        <a href="#program">برنامج 2026/2027</a>
-        <a href="#clubs">الأندية والتكوين</a>
-        <a href="#gallery">معرض الصور</a>
-        <a href="#contact">تواصل معنا</a>
-        <a href="#contact" class="nav-cta">انضم إلينا</a>
+        <a href="#home" class="active" data-i18n="nav_home">الرئيسية</a>
+        <a href="#about" data-i18n="nav_about">عن الجمعية</a>
+        <a href="#program" data-i18n="nav_program">برنامج 2026/2027</a>
+        <a href="#clubs" data-i18n="nav_clubs">الأندية والتكوين</a>
+        <a href="#gallery" data-i18n="nav_gallery">معرض الصور</a>
+        <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">FR</button>
+        <a href="#contact" class="nav-cta" data-i18n="nav_cta">انضم إلينا</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- 2. الواجهة الرئيسية السينمائية (Full-Bleed Editorial Hero) -->
+    <!-- 2. الواجهة الرئيسية السينمائية بالصورة الجماعية الحقيقية -->
     <section class="hero" id="home">
-      <img src="assets/photos/hero.jpg" alt="" class="hero-bg" aria-hidden="true" />
+      <img src="assets/photos/hero_group_real.jpg" alt="الصورة الجماعية الرسمية لجمعية الإبداعات فرع المنارة مراكش" class="hero-bg hero-bg-real" />
       <div class="hero-scrim" aria-hidden="true"></div>
       <img src="assets/logo.png" alt="" class="hero-watermark" aria-hidden="true" />
 
       <div class="container hero-grid">
         <div>
-          <span class="hero-eyebrow">A.C.E.E.C.D.S • فرع المنارة مراكش — موسم 2026/2027</span>
-          <h1>نبني الإنسان، نرعى الإبداع، ونصنع أثراً مجتمعياً مستداماً</h1>
-          <p class="hero-lead">
-            في إطار العرض الوطني لتنشيط مؤسسات الشباب، وبشراكة وثيقة مع <strong>مؤسسة دار الشباب الضحى (أبواب مراكش)</strong>، تقود <strong>جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية</strong> مبادرات تربوية وفنية وعلمية وتضامنية تخدم الطفولة والشباب بمراكش.
+          <span class="hero-eyebrow" data-i18n="hero_eyebrow">A.C.E.E.C.D.S • فرع المنارة مراكش — موسم 2026/2027</span>
+          <h1 data-i18n="hero_title">نبني الإنسان، نرعى الإبداع، ونصنع أثراً مجتمعياً مستداماً</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            في إطار العرض الوطني لتنشيط مؤسسات الشباب، وبشراكة وثيقة مع مؤسسة دار الشباب الضحى (أبواب مراكش)، تقود جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية مبادرات تربوية وفنية وعلمية وتضامنية تخدم الطفولة والشباب بمراكش.
           </p>
           <div class="hero-actions">
-            <a href="#program" class="btn btn-orange">اكتشف برنامج الموسم</a>
-            <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-glass">تصفح كتاب الحصيلة (PDF)</a>
+            <a href="#program" class="btn btn-orange" data-i18n="hero_btn_program">اكتشف برنامج الموسم</a>
+            <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-glass" data-i18n="hero_btn_pdf">تصفح كتاب الحصيلة (PDF)</a>
           </div>
         </div>
 
         <aside class="hero-emblem-panel" aria-label="بطاقة شعار الجمعية">
-          <img src="assets/logo.png" alt="الشعار الرسمي لجمعية الإبداعات A.C.E.E.C.D.S" class="hero-logo-img" width="184" height="184" />
-          <p class="hero-emblem-title">جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية</p>
+          <div class="hero-seals-row">
+            <img src="assets/logo.png" alt="الشعار الرسمي لجمعية الإبداعات A.C.E.E.C.D.S" class="hero-logo-img" style="width:136px;height:136px;margin:0;" width="136" height="136" />
+            <span class="hero-seals-divider" aria-hidden="true"></span>
+            <img src="assets/morocco_emblem.png" alt="شعار المملكة المغربية" class="hero-ma-emblem" style="width:66px;height:72px;" width="66" height="72" />
+          </div>
+          <p class="hero-emblem-title" data-i18n="emblem_title">جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية</p>
           <p class="hero-emblem-acronym">A.C.E.E.C.D.S</p>
           <div class="hero-emblem-meta">
-            <span>فرع المنارة — مراكش</span>
-            <span>برئاسة: <strong>عبد الفتاح نكاحي</strong> • رقم التسجيل: 22515</span>
+            <span data-i18n="emblem_branch">فرع المنارة — مراكش</span>
+            <span data-i18n="emblem_pres">برئاسة: عبد الفتاح نكاحي • رقم التسجيل: 22515</span>
           </div>
         </aside>
       </div>
@@ -108,19 +114,19 @@
       <div class="ledger-grid reveal">
         <div class="ledger-item">
           <div class="ledger-num" data-count="29">29</div>
-          <div class="ledger-label">نشاطاً موثقاً بالصور في موسم 2026/2027</div>
+          <div class="ledger-label" data-i18n="stat_1">نشاطاً موثقاً بالصور في موسم 2026/2027</div>
         </div>
         <div class="ledger-item">
           <div class="ledger-num" data-count="5">5</div>
-          <div class="ledger-label">أندية وورشات أسبوعية منتظمة</div>
+          <div class="ledger-label" data-i18n="stat_2">أندية وورشات أسبوعية منتظمة</div>
         </div>
         <div class="ledger-item">
           <div class="ledger-num" data-count="34">34</div>
-          <div class="ledger-label">صفحة في كتاب «منارة الإبداع» الرسمي</div>
+          <div class="ledger-label" data-i18n="stat_3">صفحة في كتاب «منارة الإبداع» الرسمي</div>
         </div>
         <div class="ledger-item">
           <div class="ledger-num" data-count="5">5</div>
-          <div class="ledger-label">أعضاء بالمكتب المسير لفرع المنارة</div>
+          <div class="ledger-label" data-i18n="stat_4">أعضاء بالمكتب المسير لفرع المنارة</div>
         </div>
       </div>
     </div>
@@ -129,39 +135,39 @@
     <section class="section" id="about">
       <div class="container story-grid reveal">
         <div>
-          <span class="eyebrow">من نحن ورسالتنا</span>
-          <h2 class="section-title">تحويل دار الشباب إلى منارة حية للتربية والإبداع والمواطنة</h2>
-          <p class="story-quote">
+          <span class="eyebrow" data-i18n="about_eyebrow">من نحن ورسالتنا</span>
+          <h2 class="section-title" data-i18n="about_title">تحويل دار الشباب إلى منارة حية للتربية والإبداع والمواطنة</h2>
+          <p class="story-quote" data-i18n="about_quote">
             «معاً من أجل طفولة مبدعة، شباب فاعل، ووطن يزدهر بقيم المواطنة والعطاء.»
           </p>
-          <p class="section-desc">
-            تنشط <strong>جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية – فرع المنارة مراكش</strong> بمقرها بـ <strong>دار الشباب الضحى (أبواب مراكش)</strong> برئاسة <strong>عبد الفتاح نكاحي</strong>، حيث نعمل على مدار السنة عبر برامج تشاركية تجمع بين المتعة والتعلم والالتزام الإنساني.
+          <p class="section-desc" data-i18n="about_desc">
+            تنشط جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية – فرع المنارة مراكش بمقرها بـ دار الشباب الضحى (أبواب مراكش) برئاسة عبد الفتاح نكاحي، حيث نعمل على مدار السنة عبر برامج تشاركية تجمع بين المتعة والتعلم والالتزام الإنساني.
           </p>
 
           <div class="pillars-row">
             <div class="pillar p-blue">
               <div class="pillar-num">01</div>
-              <h3>التأطير التربوي والفني</h3>
-              <p>مسرح، أنشودة تربوية، ورشات الأوريغامي والعقيق، القراءة الهادفة والتعبير بالألوان.</p>
+              <h3 data-i18n="p1_t">التأطير التربوي والفني</h3>
+              <p data-i18n="p1_d">مسرح، أنشودة تربوية، ورشات الأوريغامي والعقيق، القراءة الهادفة والتعبير بالألوان.</p>
             </div>
             <div class="pillar p-green">
               <div class="pillar-num">02</div>
-              <h3>المواطنة والعمل الإنساني</h3>
-              <p>مناسبات وطنية، حملات نظافة، قوافل تضامنية وزيارات إنسانية لدور الرعاية الاجتماعية.</p>
+              <h3 data-i18n="p2_t">المواطنة والعمل الإنساني</h3>
+              <p data-i18n="p2_d">مناسبات وطنية، حملات نظافة، قوافل تضامنية وزيارات إنسانية لدور الرعاية الاجتماعية.</p>
             </div>
             <div class="pillar p-orange">
               <div class="pillar-num">03</div>
-              <h3>العلوم والتمكين الرقمي</h3>
-              <p>مختبر العلماء الصغار، المهندس الصغير، المعلوميات وتطبيقات الذكاء الاصطناعي.</p>
+              <h3 data-i18n="p3_t">العلوم والتمكين الرقمي</h3>
+              <p data-i18n="p3_d">مختبر العلماء الصغار، المهندس الصغير، المعلوميات وتطبيقات الذكاء الاصطناعي.</p>
             </div>
             <div class="pillar p-plum">
               <div class="pillar-num">04</div>
-              <h3>التكوين وتأهيل الأطر</h3>
-              <p>أيام تكوينية وحصص أسبوعية لإعداد مربين ومنشطين مبدعين وفاعلين.</p>
+              <h3 data-i18n="p4_t">التكوين وتأهيل الأطر</h3>
+              <p data-i18n="p4_d">أيام تكوينية وحصص أسبوعية لإعداد مربين ومنشطين مبدعين وفاعلين.</p>
             </div>
           </div>
 
-          <a href="#governance" class="btn btn-outline btn-sm">تعرّف على المكتب المسير والشركاء ←</a>
+          <a href="#governance" class="btn btn-outline btn-sm" data-i18n="about_btn">تعرّف على المكتب المسير والشركاء ←</a>
         </div>
 
         <div class="story-collage">
@@ -171,7 +177,7 @@
           <div class="collage-inset">
             <img src="assets/photos/act01_opening_stage.jpg" alt="حفل افتتاح الموسم التربوي 2026/2027" />
           </div>
-          <div class="collage-caption">
+          <div class="collage-caption" data-i18n-html="collage_cap">
             <strong>دار الشباب الضحى — أبواب مراكش</strong>
             حياة ميدانية حقيقية موثقة بالصور في موسم 2026/2027
           </div>
@@ -181,12 +187,13 @@
 
     <!-- قسم المكتب المسير والحكامة والشركاء (Dark Institutional Band) -->
     <section class="section section-ink" id="governance">
+      <canvas class="gov-canvas" id="gov-canvas" aria-hidden="true"></canvas>
       <div class="container reveal">
         <div class="section-head">
           <div>
-            <span class="eyebrow">الحكامة والقيادة</span>
-            <h2 class="section-title">المكتب المسير لفرع المنارة مراكش</h2>
-            <p class="section-desc">فريق عمل متكامل مكون من 5 أعضاء يسهر على تخطيط وتنفيذ وتوثيق جميع الأنشطة والمبادرات وفق مبادئ الشفافية والمسؤولية.</p>
+            <span class="eyebrow" data-i18n="gov_eyebrow">الحكامة والقيادة</span>
+            <h2 class="section-title" data-i18n="gov_title">المكتب المسير لفرع المنارة مراكش</h2>
+            <p class="section-desc" data-i18n="gov_desc">فريق عمل متكامل مكون من 5 أعضاء يسهر على تخطيط وتنفيذ وتوثيق جميع الأنشطة والمبادرات وفق مبادئ الشفافية والمسؤولية.</p>
           </div>
         </div>
 
@@ -195,28 +202,28 @@
             <div class="president-top">
               <img src="assets/logo.png" alt="شعار جمعية الإبداعات" class="president-seal" width="68" height="68" />
               <div>
-                <span class="president-role">رئيس فرع المنارة — مراكش</span>
-                <h3 class="president-name">عبد الفتاح نكاحي</h3>
+                <span class="president-role" data-i18n="pres_role">رئيس فرع المنارة — مراكش</span>
+                <h3 class="president-name" data-i18n="pres_name">عبد الفتاح نكاحي</h3>
               </div>
             </div>
-            <p style="margin:0;color:rgba(255,255,255,0.82);font-size:0.94rem;line-height:1.8;">
+            <p data-i18n="pres_bio" style="margin:0;color:rgba(255,255,255,0.82);font-size:0.94rem;line-height:1.8;">
               يشرف رئيس الفرع والمكتب المسير على تنزيل البرنامج السنوي للموسم الدراسي 2026/2027 وتطوير الشراكات التربوية والمؤسساتية بمدينة مراكش.
             </p>
             <div class="president-meta">
               <div class="meta-box">
-                <strong>المقر المحتضن</strong>
-                <span>دار الشباب الضحى — أبواب مراكش</span>
+                <strong data-i18n="meta_hq_lbl">المقر المحتضن</strong>
+                <span data-i18n="meta_hq_val">دار الشباب الضحى — أبواب مراكش</span>
               </div>
               <div class="meta-box">
-                <strong>رقم التسجيل الرسمي</strong>
+                <strong data-i18n="meta_reg_lbl">رقم التسجيل الرسمي</strong>
                 <span>22515</span>
               </div>
               <div class="meta-box">
-                <strong>التركيبة</strong>
-                <span>مكتب مسير من 5 أعضاء</span>
+                <strong data-i18n="meta_comp_lbl">التركيبة</strong>
+                <span data-i18n="meta_comp_val">مكتب مسير من 5 أعضاء</span>
               </div>
               <div class="meta-box">
-                <strong>الرمز الجمعوي</strong>
+                <strong data-i18n="meta_code_lbl">الرمز الجمعوي</strong>
                 <span>A.C.E.E.C.D.S</span>
               </div>
             </div>
@@ -224,35 +231,35 @@
 
           <div class="bureau-members-grid">
             <div class="member-tile">
-              <div class="member-tile-num">العضو 02</div>
-              <h3>نائب(ة) الرئيس</h3>
-              <p>مواكبة تنزيل البرنامج السنوي وتعزيز التواصل مع الشركاء والمؤسسات المحلية.</p>
+              <div class="member-tile-num" data-i18n="mem2_num">العضو 02</div>
+              <h3 data-i18n="mem2_role">نائب(ة) الرئيس</h3>
+              <p data-i18n="mem2_desc">مواكبة تنزيل البرنامج السنوي وتعزيز التواصل مع الشركاء والمؤسسات المحلية.</p>
             </div>
             <div class="member-tile">
-              <div class="member-tile-num">العضو 03</div>
-              <h3>الكاتب(ة) العام(ة)</h3>
-              <p>تحرير المحاضر الرسمية والتقارير الأدبية وتوثيق الأنشطة والأرشيف.</p>
+              <div class="member-tile-num" data-i18n="mem3_num">العضو 03</div>
+              <h3 data-i18n="mem3_role">الكاتب(ة) العام(ة)</h3>
+              <p data-i18n="mem3_desc">تحرير المحاضر الرسمية والتقارير الأدبية وتوثيق الأنشطة والأرشيف.</p>
             </div>
             <div class="member-tile">
-              <div class="member-tile-num">العضو 04</div>
-              <h3>أمين(ة) المال</h3>
-              <p>التدبير المالي الشفاف وضبط ميزانيات المبادرات التربوية والتضامنية.</p>
+              <div class="member-tile-num" data-i18n="mem4_num">العضو 04</div>
+              <h3 data-i18n="mem4_role">أمين(ة) المال</h3>
+              <p data-i18n="mem4_desc">التدبير المالي الشفاف وضبط ميزانيات المبادرات التربوية والتضامنية.</p>
             </div>
             <div class="member-tile">
-              <div class="member-tile-num">العضو 05</div>
-              <h3>مستشار(ة) ومنسق(ة) الأنشطة</h3>
-              <p>تنشيط اللجان الوظيفية ومواكبة الأندية والورشات الأسبوعية.</p>
+              <div class="member-tile-num" data-i18n="mem5_num">العضو 05</div>
+              <h3 data-i18n="mem5_role">مستشار(ة) ومنسق(ة) الأنشطة</h3>
+              <p data-i18n="mem5_desc">تنشيط اللجان الوظيفية ومواكبة الأندية والورشات الأسبوعية.</p>
             </div>
           </div>
         </div>
 
         <div class="partners-strip">
-          <div class="partners-label">الشركاء والمؤسسات المتعاونة</div>
+          <div class="partners-label" data-i18n="partners_lbl">الشركاء والمؤسسات المتعاونة</div>
           <div class="partners-row">
-            <div class="partner-chip">مؤسسة دار الشباب الضحى<small>أبواب مراكش • المدير: السيد يوسف عامر</small></div>
-            <div class="partner-chip">العرض الوطني لتنشيط مؤسسات الشباب<small>المملكة المغربية</small></div>
-            <div class="partner-chip">مدرسة المنظر الجميل<small>شراكة تربوية وتنشيطية — مراكش</small></div>
-            <div class="partner-chip">دار الأطفال باب أغمات<small>مبادرة وتضامن اجتماعي — مراكش</small></div>
+            <div class="partner-chip" data-i18n-html="partner1">مؤسسة دار الشباب الضحى<small>أبواب مراكش • المدير: السيد يوسف عامر</small></div>
+            <div class="partner-chip" data-i18n-html="partner2">العرض الوطني لتنشيط مؤسسات الشباب<small>المملكة المغربية</small></div>
+            <div class="partner-chip" data-i18n-html="partner3">مدرسة المنظر الجميل<small>شراكة تربوية وتنشيطية — مراكش</small></div>
+            <div class="partner-chip" data-i18n-html="partner4">دار الأطفال باب أغمات<small>مبادرة وتضامن اجتماعي — مراكش</small></div>
           </div>
         </div>
       </div>
@@ -263,24 +270,27 @@
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <span class="eyebrow">الحصيلة والبرمجة الميدانية</span>
-            <h2 class="section-title">برنامج موسم 2026/2027</h2>
-            <p class="section-desc">استعرض جميع محطات الموسم مصنفة حسب المجالات، مع إمكانية البحث الفوري وفتح تفاصيل كل نشاط.</p>
+            <span class="eyebrow" data-i18n="prog_eyebrow">الحصيلة والبرمجة الميدانية</span>
+            <h2 class="section-title" data-i18n="prog_title">برنامج موسم 2026/2027</h2>
+            <p class="section-desc" data-i18n="prog_desc">استعرض جميع محطات الموسم مصنفة حسب المجالات، مع إمكانية البحث الفوري وفتح تفاصيل كل نشاط.</p>
           </div>
           <span class="count-pill" id="program-count"></span>
         </div>
 
+        <!-- مخطط تفاعلي لتوزيع أنشطة الموسم -->
+        <div class="program-chart reveal" id="program-chart" aria-label="توزيع الأنشطة حسب المجال"></div>
+
         <div class="program-controls reveal">
           <div class="filter-tabs" role="group" aria-label="تصفية أنشطة برنامج 2026/2027">
-            <button type="button" class="filter-btn active" data-program-filter="all">الكل</button>
-            <button type="button" class="filter-btn" data-program-filter="art">أنشطة فنية وتربوية</button>
-            <button type="button" class="filter-btn" data-program-filter="kids">صباحيات الأطفال والألعاب</button>
-            <button type="button" class="filter-btn" data-program-filter="national">وطنية وتضامنية</button>
-            <button type="button" class="filter-btn" data-program-filter="science">علمية وتمكين</button>
-            <button type="button" class="filter-btn" data-program-filter="camp">مخيم القرب</button>
+            <button type="button" class="filter-btn active" data-program-filter="all" data-i18n="cat_all">الكل</button>
+            <button type="button" class="filter-btn" data-program-filter="art" data-i18n="cat_art">أنشطة فنية وتربوية</button>
+            <button type="button" class="filter-btn" data-program-filter="kids" data-i18n="cat_kids">صباحيات الأطفال والألعاب</button>
+            <button type="button" class="filter-btn" data-program-filter="national" data-i18n="cat_national">وطنية وتضامنية</button>
+            <button type="button" class="filter-btn" data-program-filter="science" data-i18n="cat_science">علمية وتمكين</button>
+            <button type="button" class="filter-btn" data-program-filter="camp" data-i18n="cat_camp">مخيم القرب</button>
           </div>
           <div class="search-wrap">
-            <input type="search" id="program-search" class="search-input" placeholder="ابحث عن نشاط أو تاريخ..." aria-label="ابحث في البرنامج" />
+            <input type="search" id="program-search" class="search-input" data-i18n-placeholder="search_ph" placeholder="ابحث عن نشاط أو تاريخ..." aria-label="ابحث في البرنامج" />
           </div>
         </div>
 
@@ -294,14 +304,14 @@
       <div class="report-band-scrim" aria-hidden="true"></div>
       <div class="container report-grid reveal">
         <div>
-          <span class="eyebrow" style="color:var(--gold-400);">الإصدار التوثيقي الرسمي</span>
-          <h2 class="section-title" style="color:#fff;">كتاب «منارة الإبداع: فصول من التربية والعطاء»</h2>
-          <p class="section-desc" style="color:rgba(255,255,255,0.86);margin-bottom:1.75rem;">
-            وثيقة مرجعية مصوّرة من <strong>34 صفحة</strong> تجمع تسعة وعشرين نشاطاً ميدانياً تربوياً، وثقافياً، وفنياً، وعلمياً، وتضامنياً، وتكوينياً لفرع المنارة مراكش برسم الموسم الدراسي 2026/2027، مرفقة بالملحق الأسبوعي للتدريب ورعاية المواهب.
+          <span class="eyebrow" style="color:var(--gold-400);" data-i18n="book_eyebrow">الإصدار التوثيقي الرسمي</span>
+          <h2 class="section-title" style="color:#fff;" data-i18n="book_title">كتاب «منارة الإبداع: فصول من التربية والعطاء»</h2>
+          <p class="section-desc" style="color:rgba(255,255,255,0.86);margin-bottom:1.75rem;" data-i18n="book_desc">
+            وثيقة مرجعية مصوّرة من 34 صفحة تجمع تسعة وعشرين نشاطاً ميدانياً تربوياً، وثقافياً، وفنياً، وعلمياً، وتضامنياً، وتكوينياً لفرع المنارة مراكش برسم الموسم الدراسي 2026/2027، مرفقة بالملحق الأسبوعي للتدريب ورعاية المواهب.
           </p>
           <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
-            <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange">تحميل الكتاب الكامل (PDF)</a>
-            <a href="#gallery" class="btn btn-glass">تصفح معرض الصور</a>
+            <a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-orange" data-i18n="book_btn_dl">تحميل الكتاب الكامل (PDF)</a>
+            <a href="#gallery" class="btn btn-glass" data-i18n="book_btn_gal">تصفح معرض الصور</a>
           </div>
         </div>
 
@@ -309,10 +319,10 @@
           <small style="border-top:none;border-bottom:1px solid var(--border);padding:0 0 0.5rem;">A.C.E.E.C.D.S • 2026 / 2027</small>
           <div>
             <img src="assets/logo.png" alt="شعار جمعية الإبداعات" width="108" height="108" style="margin:0 auto;" />
-            <h3>منارة الإبداع</h3>
-            <p>فصول من التربية والعطاء</p>
+            <h3 data-i18n="book_cover_t">منارة الإبداع</h3>
+            <p data-i18n="book_cover_s">فصول من التربية والعطاء</p>
           </div>
-          <small>فرع المنارة — مراكش • 34 صفحة</small>
+          <small data-i18n="book_cover_f">فرع المنارة — مراكش • 34 صفحة</small>
         </a>
       </div>
     </section>
@@ -321,9 +331,9 @@
     <section class="section" id="clubs">
       <div class="container">
         <div class="section-head center reveal">
-          <span class="eyebrow">المسار التدريبي المنتظم</span>
-          <h2 class="section-title">الأندية والورشات الأسبوعية</h2>
-          <p class="section-desc">خمسة أندية قارة بدار الشباب الضحى (أبواب مراكش) تضمن الاستمرارية التربوية وتصقل مواهب الأطفال والشباب أسبوعياً.</p>
+          <span class="eyebrow" data-i18n="clubs_eyebrow">المسار التدريبي المنتظم</span>
+          <h2 class="section-title" data-i18n="clubs_title">الأندية والورشات الأسبوعية</h2>
+          <p class="section-desc" data-i18n="clubs_desc">خمسة أندية قارة بدار الشباب الضحى (أبواب مراكش) تضمن الاستمرارية التربوية وتصقل مواهب الأطفال والشباب أسبوعياً.</p>
         </div>
 
         <div class="clubs-grid reveal">
@@ -331,45 +341,45 @@
             <div class="club-icon" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
             </div>
-            <h3>المعلوميات</h3>
-            <p>أساسيات الحاسوب، البحث الآمن، والمهارات الرقمية الداعمة للتعلم الذاتي والتميز الدراسي.</p>
-            <button type="button" class="text-link-btn" data-club-register="المعلوميات">سجّل في النادي ←</button>
+            <h3 data-i18n="c1_t">المعلوميات</h3>
+            <p data-i18n="c1_d">أساسيات الحاسوب، البحث الآمن، والمهارات الرقمية الداعمة للتعلم الذاتي والتميز الدراسي.</p>
+            <button type="button" class="text-link-btn" data-club-register="المعلوميات" data-i18n="club_btn">سجّل في النادي ←</button>
           </article>
 
           <article class="club-card c-orange">
             <div class="club-icon" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 10s3-3 10-3 10 3 10 3v5c0 4-4.5 6-10 6S2 19 2 15v-5z"></path><circle cx="9" cy="13" r="1"></circle><circle cx="15" cy="13" r="1"></circle></svg>
             </div>
-            <h3>المسرح</h3>
-            <p>تدريب أسبوعي على التعبير الجسدي والصوتي والارتجال لتعزيز الثقة بالنفس ومواجهة الجمهور.</p>
-            <button type="button" class="text-link-btn" data-club-register="المسرح">سجّل في النادي ←</button>
+            <h3 data-i18n="c2_t">المسرح</h3>
+            <p data-i18n="c2_d">تدريب أسبوعي على التعبير الجسدي والصوتي والارتجال لتعزيز الثقة بالنفس ومواجهة الجمهور.</p>
+            <button type="button" class="text-link-btn" data-club-register="المسرح" data-i18n="club_btn">سجّل في النادي ←</button>
           </article>
 
           <article class="club-card c-blue">
             <div class="club-icon" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4z"></path><circle cx="9.5" cy="11" r="1"></circle><circle cx="14.5" cy="11" r="1"></circle></svg>
             </div>
-            <h3>الذكاء الاصطناعي</h3>
-            <p>استكشاف مبسط وهادف لتطبيقات الذكاء الاصطناعي وأدوات الإبداع الرقمي لمستقبل الجيل الصاعد.</p>
-            <button type="button" class="text-link-btn" data-club-register="الذكاء الاصطناعي">سجّل في النادي ←</button>
+            <h3 data-i18n="c3_t">الذكاء الاصطناعي</h3>
+            <p data-i18n="c3_d">استكشاف مبسط وهادف لتطبيقات الذكاء الاصطناعي وأدوات الإبداع الرقمي لمستقبل الجيل الصاعد.</p>
+            <button type="button" class="text-link-btn" data-club-register="الذكاء الاصطناعي" data-i18n="club_btn">سجّل في النادي ←</button>
           </article>
 
           <article class="club-card c-green">
             <div class="club-icon" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
             </div>
-            <h3>تحفيظ القرآن الكريم</h3>
-            <p>حصص تربوية للحفظ والتلاوة والتدبر وغرس القيم الإسلامية والأخلاق الحميدة لدى الناشئة.</p>
-            <button type="button" class="text-link-btn" data-club-register="تحفيظ القرآن الكريم">سجّل في النادي ←</button>
+            <h3 data-i18n="c4_t">تحفيظ القرآن الكريم</h3>
+            <p data-i18n="c4_d">حصص تربوية للحفظ والتلاوة والتدبر وغرس القيم الإسلامية والأخلاق الحميدة لدى الناشئة.</p>
+            <button type="button" class="text-link-btn" data-club-register="تحفيظ القرآن الكريم" data-i18n="club_btn">سجّل في النادي ←</button>
           </article>
 
           <article class="club-card c-plum">
             <div class="club-icon" aria-hidden="true">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
             </div>
-            <h3>التكوين الأسبوعي</h3>
-            <p>تأطير مستمر في الأنشودة التربوية وتقنيات التنشيط وتأهيل الأطر الشابة لرعاية المواهب.</p>
-            <button type="button" class="text-link-btn" data-club-register="التكوين الأسبوعي">سجّل في النادي ←</button>
+            <h3 data-i18n="c5_t">التكوين الأسبوعي</h3>
+            <p data-i18n="c5_d">تأطير مستمر في الأنشودة التربوية وتقنيات التنشيط وتأهيل الأطر الشابة لرعاية المواهب.</p>
+            <button type="button" class="text-link-btn" data-club-register="التكوين الأسبوعي" data-i18n="club_btn">سجّل في النادي ←</button>
           </article>
         </div>
       </div>
@@ -380,16 +390,16 @@
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <span class="eyebrow">ذاكرة الميدان</span>
-            <h2 class="section-title">معرض الصور</h2>
-            <p class="section-desc">صور حقيقية توثق أنشطة ومبادرات فرع المنارة مراكش. اضغط على أي صورة للتكبير والتنقل بينها.</p>
+            <span class="eyebrow" data-i18n="gal_eyebrow">ذاكرة الميدان</span>
+            <h2 class="section-title" data-i18n="gal_title">معرض الصور</h2>
+            <p class="section-desc" data-i18n="gal_desc">صور حقيقية توثق أنشطة ومبادرات فرع المنارة مراكش. اضغط على أي صورة للتكبير والتنقل بينها.</p>
           </div>
           <div class="filter-tabs" role="group" aria-label="تصفية معرض الصور">
-            <button type="button" class="filter-btn active" data-gallery-filter="all">الكل</button>
-            <button type="button" class="filter-btn" data-gallery-filter="art">فنية وتربوية</button>
-            <button type="button" class="filter-btn" data-gallery-filter="kids">الأطفال والألعاب</button>
-            <button type="button" class="filter-btn" data-gallery-filter="national">وطنية وتضامنية</button>
-            <button type="button" class="filter-btn" data-gallery-filter="science">علمية</button>
+            <button type="button" class="filter-btn active" data-gallery-filter="all" data-i18n="g_all">الكل</button>
+            <button type="button" class="filter-btn" data-gallery-filter="art" data-i18n="g_art">فنية وتربوية</button>
+            <button type="button" class="filter-btn" data-gallery-filter="kids" data-i18n="g_kids">الأطفال والألعاب</button>
+            <button type="button" class="filter-btn" data-gallery-filter="national" data-i18n="g_nat">وطنية وتضامنية</button>
+            <button type="button" class="filter-btn" data-gallery-filter="science" data-i18n="g_sci">علمية</button>
           </div>
         </div>
 
@@ -402,9 +412,9 @@
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <span class="eyebrow">انضم إلينا أو راسلنا</span>
-            <h2 class="section-title">تواصل معنا</h2>
-            <p class="section-desc">نسعد بتلقي رسائلكم واستفساراتكم حول الانخراط، التطوع، التسجيل في الأندية الأسبوعية، أو بناء شراكات جديدة.</p>
+            <span class="eyebrow" data-i18n="ct_eyebrow">انضم إلينا أو راسلنا</span>
+            <h2 class="section-title" data-i18n="ct_title">تواصل معنا</h2>
+            <p class="section-desc" data-i18n="ct_desc">نسعد بتلقي رسائلكم واستفساراتكم حول الانخراط، التطوع، التسجيل في الأندية الأسبوعية، أو بناء شراكات جديدة.</p>
           </div>
         </div>
 
@@ -414,52 +424,52 @@
             <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
               <div class="form-row">
                 <div class="form-group">
-                  <label for="contact-name">الاسم الكامل *</label>
+                  <label for="contact-name" data-i18n="f_name">الاسم الكامل *</label>
                   <input type="text" id="contact-name" name="name" class="input-field" placeholder="مثال: سلمى الإدريسي" required />
-                  <span class="field-error">يرجى إدخال الاسم الكامل (3 أحرف على الأقل).</span>
+                  <span class="field-error" data-i18n="err_name">يرجى إدخال الاسم الكامل (3 أحرف على الأقل).</span>
                 </div>
                 <div class="form-group">
-                  <label for="contact-reach">البريد الإلكتروني أو رقم الهاتف *</label>
+                  <label for="contact-reach" data-i18n="f_reach">البريد الإلكتروني أو رقم الهاتف *</label>
                   <input type="text" id="contact-reach" name="contact" class="input-field" placeholder="example@mail.com أو 06XXXXXXXX" required />
-                  <span class="field-error">يرجى إدخال بريد إلكتروني أو رقم هاتف صحيح.</span>
+                  <span class="field-error" data-i18n="err_reach">يرجى إدخال بريد إلكتروني أو رقم هاتف صحيح.</span>
                 </div>
               </div>
 
               <div class="form-group">
-                <label for="contact-subject">الموضوع *</label>
+                <label for="contact-subject" data-i18n="f_subj">الموضوع *</label>
                 <select id="contact-subject" name="subject" class="input-field" required>
-                  <option value="">اختر موضوع الرسالة...</option>
-                  <option value="الانخراط والتطوع في الجمعية">الانخراط والتطوع في الجمعية</option>
-                  <option value="التسجيل في الأندية والورشات الأسبوعية">التسجيل في الأندية والورشات الأسبوعية</option>
-                  <option value="اقتراح شراكة أو مبادرة مشتركة">اقتراح شراكة أو مبادرة مشتركة</option>
-                  <option value="استفسار عام">استفسار عام</option>
+                  <option value="" data-i18n="opt_0">اختر موضوع الرسالة...</option>
+                  <option value="الانخراط والتطوع في الجمعية" data-i18n="opt_1">الانخراط والتطوع في الجمعية</option>
+                  <option value="التسجيل في الأندية والورشات الأسبوعية" data-i18n="opt_2">التسجيل في الأندية والورشات الأسبوعية</option>
+                  <option value="اقتراح شراكة أو مبادرة مشتركة" data-i18n="opt_3">اقتراح شراكة أو مبادرة مشتركة</option>
+                  <option value="استفسار عام" data-i18n="opt_4">استفسار عام</option>
                 </select>
-                <span class="field-error">يرجى اختيار موضوع الرسالة.</span>
+                <span class="field-error" data-i18n="err_subj">يرجى اختيار موضوع الرسالة.</span>
               </div>
 
               <div class="form-group">
-                <label for="contact-message">الرسالة *</label>
+                <label for="contact-message" data-i18n="f_msg">الرسالة *</label>
                 <textarea id="contact-message" name="message" rows="5" class="input-field" placeholder="اكتب رسالتك أو استفسارك هنا..." required></textarea>
-                <span class="field-error">يرجى كتابة رسالة لا تقل عن 10 أحرف.</span>
+                <span class="field-error" data-i18n="err_msg">يرجى كتابة رسالة لا تقل عن 10 أحرف.</span>
               </div>
 
-              <button type="submit" class="btn btn-primary" style="width:100%;">إرسال الرسالة</button>
+              <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="f_send">إرسال الرسالة</button>
               <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
             </form>
           </div>
 
           <!-- بطاقة معلومات الفرع الرسمية -->
           <aside class="contact-info-card">
-            <h3>معلومات الفرع والتواصل</h3>
-            <p>جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية – فرع المنارة مراكش.</p>
+            <h3 data-i18n="info_title">معلومات الفرع والتواصل</h3>
+            <p data-i18n="info_sub">جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية – فرع المنارة مراكش.</p>
             <ul class="info-items">
               <li>
                 <span class="info-icon" aria-hidden="true">
                   <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                 </span>
                 <div>
-                  <strong>المقر الرسمي</strong>
-                  <span>دار الشباب الضحى، أبواب مراكش — مقاطعة المنارة، مراكش</span>
+                  <strong data-i18n="info_hq_l">المقر الرسمي</strong>
+                  <span data-i18n="info_hq_v">دار الشباب الضحى، أبواب مراكش — مقاطعة المنارة، مراكش</span>
                 </div>
               </li>
               <li>
@@ -467,8 +477,8 @@
                   <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
                 </span>
                 <div>
-                  <strong>رئاسة الفرع</strong>
-                  <span>عبد الفتاح نكاحي — مكتب مسير من 5 أعضاء</span>
+                  <strong data-i18n="info_pr_l">رئاسة الفرع</strong>
+                  <span data-i18n="info_pr_v">عبد الفتاح نكاحي — مكتب مسير من 5 أعضاء</span>
                 </div>
               </li>
               <li>
@@ -476,20 +486,20 @@
                   <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
                 </span>
                 <div>
-                  <strong>الموسم ورقم التسجيل</strong>
-                  <span>2026/2027 • رقم التسجيل: 22515</span>
+                  <strong data-i18n="info_rg_l">الموسم ورقم التسجيل</strong>
+                  <span data-i18n="info_rg_v">2026/2027 • رقم التسجيل: 22515</span>
                 </div>
               </li>
             </ul>
 
             <a href="https://www.facebook.com/ACEECDSMarrakech" target="_blank" rel="noopener noreferrer" class="fb-btn">
               <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
-              صفحتنا على فيسبوك (ACEECDSMarrakech)
+              <span data-i18n="fb_lbl">صفحتنا على فيسبوك (ACEECDSMarrakech)</span>
             </a>
 
             <div class="map-link-box">
-              <span>📍 أبواب مراكش — مقاطعة المنارة</span>
-              <a href="https://maps.google.com/?q=Dar+Chabab+Doha+Abwab+Marrakech" target="_blank" rel="noopener noreferrer">فتح الخريطة ←</a>
+              <span data-i18n="map_lbl">📍 أبواب مراكش — مقاطعة المنارة</span>
+              <a href="https://maps.google.com/?q=Dar+Chabab+Doha+Abwab+Marrakech" target="_blank" rel="noopener noreferrer" data-i18n="map_btn">فتح الخريطة ←</a>
             </div>
           </aside>
         </div>
@@ -506,48 +516,48 @@
           <div class="footer-brand">
             <img src="assets/logo.png" alt="شعار جمعية الإبداعات" class="footer-logo" width="62" height="62" />
             <div>
-              <strong>جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية</strong>
-              <span>فرع المنارة مراكش • A.C.E.E.C.D.S</span>
+              <strong data-i18n="ft_name">جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية</strong>
+              <span data-i18n="ft_sub">فرع المنارة مراكش • A.C.E.E.C.D.S</span>
             </div>
           </div>
-          <p style="margin:0;font-size:0.86rem;line-height:1.8;">
+          <p data-i18n="ft_desc" style="margin:0;font-size:0.86rem;line-height:1.8;">
             منصة رسمية توثّق رسالتنا التربوية والثقافية والتضامنية بمقر دار الشباب الضحى (أبواب مراكش)، تحت رئاسة عبد الفتاح نكاحي.
           </p>
         </div>
 
         <div class="footer-col">
-          <h4>التنقل</h4>
+          <h4 data-i18n="ft_c1">التنقل</h4>
           <ul class="footer-links">
-            <li><a href="#home">الرئيسية</a></li>
-            <li><a href="#about">عن الجمعية</a></li>
-            <li><a href="#governance">المكتب المسير والشركاء</a></li>
-            <li><a href="#program">برنامج 2026/2027</a></li>
+            <li><a href="#home" data-i18n="nav_home">الرئيسية</a></li>
+            <li><a href="#about" data-i18n="nav_about">عن الجمعية</a></li>
+            <li><a href="#governance" data-i18n="gov_title">المكتب المسير والشركاء</a></li>
+            <li><a href="#program" data-i18n="nav_program">برنامج 2026/2027</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>الأندية والوثائق</h4>
+          <h4 data-i18n="ft_c2">الأندية والوثائق</h4>
           <ul class="footer-links">
-            <li><a href="#clubs">الأندية الأسبوعية</a></li>
-            <li><a href="#gallery">معرض الصور</a></li>
-            <li><a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer">كتاب «منارة الإبداع» (PDF)</a></li>
-            <li><a href="#contact">انضم إلينا / تواصل معنا</a></li>
+            <li><a href="#clubs" data-i18n="nav_clubs">الأندية الأسبوعية</a></li>
+            <li><a href="#gallery" data-i18n="nav_gallery">معرض الصور</a></li>
+            <li><a href="assets/docs/manara-al-ibdaa-2026-2027.pdf" target="_blank" rel="noopener noreferrer" data-i18n="ft_pdf">كتاب «منارة الإبداع» (PDF)</a></li>
+            <li><a href="#contact" data-i18n="nav_cta">انضم إلينا / تواصل معنا</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>بيانات رسمية</h4>
+          <h4 data-i18n="ft_c3">بيانات رسمية</h4>
           <ul class="footer-links">
-            <li>دار الشباب الضحى (أبواب مراكش)</li>
-            <li>الرئيس: عبد الفتاح نكاحي</li>
-            <li>رقم التسجيل: 22515</li>
-            <li>الموسم: 2026 / 2027</li>
+            <li data-i18n="info_hq_v">دار الشباب الضحى (أبواب مراكش)</li>
+            <li data-i18n="ft_pres">الرئيس: عبد الفتاح نكاحي</li>
+            <li data-i18n="util_reg">رقم التسجيل: 22515</li>
+            <li>2026 / 2027</li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© <span id="current-year">2026</span> جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية – فرع المنارة مراكش. جميع الحقوق محفوظة.</span>
+        <span data-i18n-html="ft_copy">© <span id="current-year">2027</span> جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية – فرع المنارة مراكش. جميع الحقوق محفوظة.</span>
         <a href="https://www.facebook.com/ACEECDSMarrakech" target="_blank" rel="noopener noreferrer" class="footer-fb" aria-label="صفحة فيسبوك ACEECDSMarrakech">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
           ACEECDSMarrakech

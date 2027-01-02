@@ -1,34 +1,24 @@
 # موقع جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية — فرع المنارة مراكش (`A.C.E.E.C.D.S`)
 
-موقع إلكتروني ثابت (HTML5 / CSS3 / JavaScript) باللغة العربية (`RTL`)، بألوان مستوحاة مباشرة من الشعار الرسمي للجمعية (`assets/logo.png`)، وجاهز للنشر المباشر على **GitHub Pages** أو **Netlify**.
+**Association de Créations, de l'Éducation, de l'Encadrement Culturel et le Développement Social — Section Ménara Marrakech**
 
-## هيكلة الملفات
+- **المقر:** دار الشباب الضحى (أبواب مراكش)
+- **الرئيس:** عبد الفتاح نكاحي (مكتب مسير من 5 أعضاء)
+- **رقم التسجيل الرسمي:** `22515`
+- **الموسم:** `2026/2027`
+- **الرابط المباشر:** https://ayoub123-ar.github.io/aceecds-menara/
 
-```text
-aceecds-menara-website/
-├── index.html          # الصفحة الرئيسية الكاملة بجميع الأقسام الـ 8
-├── styles.css          # نظام الألوان والتصميم المستوحى من الشعار
-├── script.js           # الفلترة، Lightbox، التحقق من نموذج التواصل، والتنقل المتجاوب
-├── assets/
-│   ├── logo.png        # شعار الجمعية الرسمي (PNG دائري بخلفية شفافة)
-│   ├── favicon.png     # أيقونة التبويب (64×64)
-│   ├── photos/         # الصور الميدانية الحقيقية لأنشطة فرع المنارة
-│   └── docs/
-│       └── manara-al-ibdaa-2026-2027.pdf   # كتاب الحصيلة الرسمي (34 صفحة)
-└── README.md
-```
+## التقنيات واللغات المستخدمة
 
-## ربط نموذج التواصل بـ Formspree
+| الطبقة | الملف | الدور |
+| :--- | :--- | :--- |
+| **HTML5** | `index.html` | الهيكلة الدلالية (AR RTL / FR LTR)، SEO وOpen Graph |
+| **CSS3** | `styles.css` | التصميم المؤسساتي المتجاوب وألوان الهوية المستوحاة من الشعار |
+| **JavaScript (ES2024)** | `script.js` | محرك الترجمة (`AR / FR`)، الفلترة والبحث، `Lightbox`، المخطط التفاعلي، وخلفية `Canvas` |
+| **JSON** | `data/content.json` | قاعدة البيانات الثابتة ثنائية اللغة للأنشطة ومعرض الصور |
+| **SVG** | مضمّن في الواجهة | الأيقونات المتجهة الدقيقة |
+| **SQL** *(اختياري)* | `backend/schema.sql` | بنية قاعدة بيانات MySQL/MariaDB للأنشطة والمكتب والرسائل |
+| **PHP 8** *(اختياري)* | `backend/api.php` | نقطة نهاية لحفظ رسائل التواصل في MySQL على استضافات PHP |
+| **Python 3** *(اختياري)* | `backend/server.py` | خادم محلي خفيف مع API وقاعدة SQLite (`python3 backend/server.py`) |
 
-افتح `index.html` وابحث عن السطر:
-
-```html
-<form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
-```
-
-واستبدل `YOUR_FORM_ID` بمعرّف النموذج الخاص ببريد الجمعية في Formspree، وسيعمل الإرسال فوراً.
-
-## النشر السريع
-
-- **Netlify Drop:** اسحب مجلد `aceecds-menara-website` وأفلته في لوحة Netlify Drop.
-- **GitHub Pages:** ارفع ملفات المجلد إلى مستودع GitHub وفعّل GitHub Pages من `Settings → Pages`.
+> **ملاحظة حول الاستضافة:** يعمل الموقع بالكامل حالياً بشكل مباشر وسريع على **GitHub Pages** باستخدام `HTML5 + CSS3 + JavaScript + JSON + SVG`. أما مجلد `backend/` (`Python / PHP / SQL`) فهو مهيأ اختيارياً لمن يرغب لاحقاً في نقل الموقع إلى خادم خاص بقاعدة بيانات.

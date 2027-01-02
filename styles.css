@@ -1791,6 +1791,198 @@ button, input, select, textarea {
   transform: translateY(0);
 }
 
+/* ---------- شعار المملكة المغربية ومبدل اللغة AR/FR ---------- */
+.utility-emblem {
+  width: 24px;
+  height: 26px;
+  object-fit: contain;
+  vertical-align: middle;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35));
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.78rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-900);
+  font-family: var(--font-display);
+  font-size: 0.79rem;
+  font-weight: 800;
+  cursor: pointer;
+  margin-right: 0.25rem;
+  transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+  white-space: nowrap;
+}
+
+.lang-toggle:hover {
+  border-color: var(--blue-700);
+  color: var(--blue-700);
+  background: var(--blue-100);
+}
+
+.hero-seals-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin-bottom: 0.85rem;
+}
+
+.hero-ma-emblem {
+  width: 44px;
+  height: 48px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.12));
+}
+
+.hero-seals-divider {
+  width: 1px;
+  height: 36px;
+  background: var(--border-strong);
+}
+
+/* خلفية Canvas تفاعلية خفيفة في قسم الحكامة */
+.gov-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.35;
+  z-index: 1;
+}
+
+/* مخطط تفاعلي لتوزيع أنشطة الموسم */
+.program-chart {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.35rem;
+  margin-bottom: 1.6rem;
+  box-shadow: var(--shadow-xs);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.9rem;
+}
+
+.chart-bar-btn {
+  background: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius-xs);
+  padding: 0.45rem 0.5rem;
+  cursor: pointer;
+  text-align: right;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.chart-bar-btn:hover,
+.chart-bar-btn.active {
+  background: var(--surface);
+  border-color: var(--border-strong);
+}
+
+.chart-bar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink-900);
+  gap: 0.35rem;
+}
+
+.chart-track {
+  height: 8px;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--surface);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.chart-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.5s ease;
+}
+
+.hero-bg-real {
+  object-position: center 42%;
+  opacity: 0.54;
+}
+
+/* عكس دقيق لبعض الهوامش عند التبديل إلى الفرنسية (LTR) */
+html[dir="ltr"] .hero-scrim {
+  background:
+    linear-gradient(90deg, rgba(5, 22, 48, 0.94) 0%, rgba(7, 34, 75, 0.82) 52%, rgba(7, 34, 75, 0.52) 100%),
+    radial-gradient(circle at 82% 80%, rgba(239, 123, 22, 0.2), transparent 46%);
+}
+
+html[dir="ltr"] .story-quote {
+  border-right: none;
+  border-left: 4px solid var(--orange-500);
+  padding: 0.25rem 0 0.25rem 1.2rem;
+}
+
+html[dir="ltr"] .nav-links a.nav-cta {
+  margin-right: 0;
+  margin-left: 0.55rem;
+}
+
+html[dir="ltr"] .lang-toggle {
+  margin-right: 0;
+  margin-left: 0.25rem;
+}
+
+html[dir="ltr"] .footer-col h4::after {
+  right: auto;
+  left: 0;
+}
+
+html[dir="ltr"] .chart-bar-btn,
+html[dir="ltr"] .gallery-item {
+  text-align: left;
+}
+
+html[dir="ltr"] .hero-watermark {
+  left: auto;
+  right: -80px;
+}
+
+html[dir="ltr"] .back-top {
+  left: auto;
+  right: 1.4rem;
+}
+
+html[dir="ltr"] select.input-field {
+  padding-left: 0.95rem;
+  padding-right: 2.3rem;
+  background-position: right 0.85rem center;
+}
+
+@media (max-width: 980px) {
+  .program-chart {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lang-toggle {
+    margin: 0.35rem 0;
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .program-chart {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* تحسين سهم القائمة المنسدلة في RTL */
 select.input-field {
   appearance: none;

@@ -1,0 +1,425 @@
+{
+  "organization": {
+    "acronym": "A.C.E.E.C.D.S",
+    "regNumber": "22515",
+    "season": "2026/2027",
+    "facebook": "https://www.facebook.com/ACEECDSMarrakech",
+    "facebookHandle": "ACEECDSMarrakech",
+    "bookPdf": "assets/docs/manara-al-ibdaa-2026-2027.pdf",
+    "mapUrl": "https://maps.google.com/?q=Dar+Chabab+Doha+Abwab+Marrakech",
+    "ar": {
+      "name": "جمعية الإبداعات للتأطير التربوي والثقافي والتنمية الاجتماعية",
+      "shortName": "جمعية الإبداعات",
+      "branch": "فرع المنارة مراكش",
+      "hq": "دار الشباب الضحى (أبواب مراكش)",
+      "president": "عبد الفتاح نكاحي",
+      "framework": "العرض الوطني لتنشيط مؤسسات الشباب — المملكة المغربية"
+    },
+    "fr": {
+      "name": "Association de Créations, de l'Éducation, de l'Encadrement Culturel et le Développement Social",
+      "shortName": "ACEECDS",
+      "branch": "Section Ménara Marrakech",
+      "hq": "Dar Chabab Doha (Abwab Marrakech)",
+      "president": "Abdel Fattah Nakahi",
+      "framework": "Offre Nationale d'Animation des Maisons de Jeunes — Royaume du Maroc"
+    }
+  },
+  "program": [
+    {
+      "category": "art",
+      "image": "assets/photos/act01_opening_stage.jpg",
+      "ar": {
+        "title": "افتتاح الموسم التربوي 2026/2027",
+        "date": "أكتوبر 2026",
+        "location": "دار الشباب الضحى (أبواب مراكش)",
+        "desc": "الانطلاقة الرسمية لأنشطة الموسم وسط حضور وازن للأسر والأطفال وأطر الفرع وفقرات تعريفية وحفل ضيافة.",
+        "details": "شكّل حفل الافتتاح الانطلاقة الرسمية لبرنامج الموسم التربوي بدار الشباب الضحى (أبواب مراكش)، في إطار تنزيل العرض الوطني لتنشيط مؤسسات الشباب، بحضور الأسر والأطفال وأطر الفرع."
+      },
+      "fr": {
+        "title": "Ouverture de la saison éducative 2026/2027",
+        "date": "Octobre 2026",
+        "location": "Dar Chabab Doha (Abwab Marrakech)",
+        "desc": "Lancement officiel du programme annuel en présence des familles, des enfants et des animateurs.",
+        "details": "La cérémonie d'ouverture a marqué le coup d'envoi officiel du programme annuel à Dar Chabab Doha avec une présentation des projets et un moment de convivialité."
+      }
+    },
+    {
+      "category": "art",
+      "image": "assets/photos/act02_beads_workshop.jpg",
+      "ar": {
+        "title": "ورشة «العقيق» والأعمال اليدوية",
+        "date": "أكتوبر 2026",
+        "location": "دار الشباب الضحى",
+        "desc": "تنمية المهارات الدقيقة والحس الجمالي لدى الأطفال عبر صناعة أساور وإبداعات يدوية متناسقة الألوان.",
+        "details": "ورشة يدوية وفنية هدفت إلى تنمية المهارات الدقيقة والحس الجمالي عبر تقنيات نظم العقيق وتناسق الألوان بإشراف مؤطرات الفرع."
+      },
+      "fr": {
+        "title": "Atelier de perles & travaux manuels",
+        "date": "Octobre 2026",
+        "location": "Dar Chabab Doha",
+        "desc": "Développement de la motricité fine et du sens artistique à travers la création de bracelets.",
+        "details": "Un atelier créatif encadré par les animatrices de la section pour apprendre l'harmonie des couleurs et le savoir-faire manuel."
+      }
+    },
+    {
+      "category": "art",
+      "image": "assets/photos/act14_origami_hall.jpg",
+      "ar": {
+        "title": "ورشة الأوريغامي (فن طيّ الورق)",
+        "date": "موسم 2026/2027",
+        "location": "دار الشباب الضحى",
+        "desc": "تحويل الورق البسيط إلى مجسمات فنية متقنة تجمع بين الدقة والصبر والتعلم الممتع.",
+        "details": "أطلق الأطفال العنان لخيالهم ومواهبهم لتحويل الورق البسيط إلى مجسمات وأشكال فنية متقنة تجمع بين الإبداع والتركيز."
+      },
+      "fr": {
+        "title": "Atelier d'origami (art du pliage)",
+        "date": "Saison 2026/2027",
+        "location": "Dar Chabab Doha",
+        "desc": "Transformer de simples feuilles de papier en créations géométriques développant patience et précision.",
+        "details": "Les enfants ont exprimé leur créativité en réalisant des figures d'origami détaillées dans une ambiance ludique et éducative."
+      }
+    },
+    {
+      "category": "art",
+      "image": "assets/photos/act05_reading_room.jpg",
+      "ar": {
+        "title": "ورشة المطالعة «دار الشباب تقرأ»",
+        "date": "أكتوبر 2026",
+        "location": "مكتبة دار الشباب الضحى",
+        "desc": "ترسيخ الصلة بالكتاب وتوسيع المدارك المعرفية واللغوية عبر تشكيلة متنوعة من القصص والكتب.",
+        "details": "نشاط ثقافي يرسخ حب القراءة لدى الأطفال واليافعين في أجواء هادئة ومحفزة."
+      },
+      "fr": {
+        "title": "Atelier de lecture « Dar Chabab lit »",
+        "date": "Octobre 2026",
+        "location": "Bibliothèque Dar Chabab Doha",
+        "desc": "Renforcer le lien avec le livre et enrichir le vocabulaire grâce à une sélection variée de contes.",
+        "details": "Une séance culturelle dédiée au plaisir de lire et à l'éveil intellectuel des jeunes."
+      }
+    },
+    {
+      "category": "art",
+      "image": "assets/photos/act07_coloring.jpg",
+      "ar": {
+        "title": "ورشة التعبير بالألوان",
+        "date": "أكتوبر 2026",
+        "location": "دار الشباب الضحى",
+        "desc": "فضاء فني حر للتعبير البصري وإطلاق الخيال الإبداعي عبر الرسم والتلوين.",
+        "details": "مساحة فنية حرة للتعبير البصري وتبادل الأفكار حول تناسق الألوان في جو هادئ ومنظم."
+      },
+      "fr": {
+        "title": "Atelier d'expression par les couleurs",
+        "date": "Octobre 2026",
+        "location": "Dar Chabab Doha",
+        "desc": "Espace libre d'expression visuelle et d'imagination créative par le dessin et le coloriage.",
+        "details": "Les participants explorent les harmonies chromatiques et libèrent leur imagination."
+      }
+    },
+    {
+      "category": "art",
+      "image": "assets/photos/education.jpg",
+      "ar": {
+        "title": "لعبة «القصة التي لا تنتهي»",
+        "date": "موسم 2026/2027",
+        "location": "دار الشباب الضحى",
+        "desc": "نشاط تفاعلي للسرد القصصي الجماعي ينقل الطفل من موقع المتلقي إلى موقع المؤلف المشارك.",
+        "details": "ساهم كل طفل في كتابة فصل جديد من الحكاية لتنمية الخيال والتعبير الشفهي والتواصل."
+      },
+      "fr": {
+        "title": "Jeu « L'histoire sans fin »",
+        "date": "Saison 2026/2027",
+        "location": "Dar Chabab Doha",
+        "desc": "Animation interactive de narration collective où chaque enfant devient co-auteur de l'histoire.",
+        "details": "Un jeu stimulant l'imagination, l'expression orale et l'esprit de collaboration."
+      }
+    },
+    {
+      "category": "art",
+      "image": "assets/photos/culture.jpg",
+      "ar": {
+        "title": "ورشة أناشيد عيد الاستقلال (الذكرى 71)",
+        "date": "18 نونبر 2026",
+        "location": "دار الشباب الضحى",
+        "desc": "تنمية المواهب الصوتية والفنية وترسيخ قيم المواطنة وحب الوطن والذاكرة الوطنية.",
+        "details": "ورشة جمعت بين صفاء الأداء الصوتي وعمق الذاكرة الوطنية لتقريب دلالات الاستقلال من الناشئة."
+      },
+      "fr": {
+        "title": "Atelier de chants de la Fête de l'Indépendance (71e anniv.)",
+        "date": "18 novembre 2026",
+        "location": "Dar Chabab Doha",
+        "desc": "Épanouissement vocal et artistique autour des valeurs de citoyenneté et de mémoire nationale.",
+        "details": "Une session éducative reliant la pédagogie du chant à l'histoire nationale du Maroc."
+      }
+    },
+    {
+      "category": "kids",
+      "image": "assets/photos/act03_fun_morning_group.jpg",
+      "ar": {
+        "title": "صبيحة للأطفال والتنشيط التربوي",
+        "date": "11 أكتوبر و22 نونبر 2026",
+        "location": "دار الشباب الضحى",
+        "desc": "محطتان مليئتان بالبهجة والألعاب الجماعية والهواء الطلق لتعزيز الاندماج وروح الفريق.",
+        "details": "صبيحتان ترفيهيتان مع فقرات الشخصيات الكرتونية والألعاب الحركية الجماعية التي عززت اندماج الأطفال."
+      },
+      "fr": {
+        "title": "Matinées récréatives pour enfants",
+        "date": "11 oct. & 22 nov. 2026",
+        "location": "Dar Chabab Doha",
+        "desc": "Deux rendez-vous festifs mêlant jeux collectifs, plein air et cohésion d'équipe.",
+        "details": "Animations dynamiques avec mascottes et jeux moteurs renforçant l'attachement à Dar Chabab."
+      }
+    },
+    {
+      "category": "kids",
+      "image": "assets/photos/act06_snail_game.jpg",
+      "ar": {
+        "title": "لعبة «الحلزون» التفاعلية",
+        "date": "18 أكتوبر 2026",
+        "location": "الساحة الخارجية لدار الشباب",
+        "desc": "لعبة حركية ومعرفية بخانات مرقمة وتحديات تربوية تنمي التركيز والتعاون واحترام القواعد.",
+        "details": "نشاط تفاعلي وحركي بالساحة الخارجية يجمع بين اللعب والتعلم عبر لوحة لعبة الحلزون."
+      },
+      "fr": {
+        "title": "Jeu interactif de « l'Escargot »",
+        "date": "18 octobre 2026",
+        "location": "Cour extérieure Dar Chabab",
+        "desc": "Parcours ludique et éducatif à cases numérotées favorisant concentration et respect des règles.",
+        "details": "Une activité dynamique combinant jeu de société géant et défis pédagogiques."
+      }
+    },
+    {
+      "category": "kids",
+      "image": "assets/photos/act10_indoor_games.jpg",
+      "ar": {
+        "title": "عرض فيلم تربوي وألعاب داخلية",
+        "date": "2 نونبر 2026",
+        "location": "قاعة العروض بدار الشباب",
+        "desc": "جمع بين التربية على الصورة والنقاش التفاعلي، وتحديات الألعاب الداخلية لتنمية الذكاء الجماعي.",
+        "details": "أمسية فيلم تربوي تلاها نقاش وتحديات حركية داخلية بألعاب الحلقات والكرة."
+      },
+      "fr": {
+        "title": "Projection éducative & jeux intérieurs",
+        "date": "2 novembre 2026",
+        "location": "Salle de projection Dar Chabab",
+        "desc": "Éducation à l'image suivie d'un débat et de défis collectifs développant agilité et entraide.",
+        "details": "Séance cinématographique éducative complétée par des jeux de cerceaux et d'équipe."
+      }
+    },
+    {
+      "category": "kids",
+      "image": "assets/photos/act09_cinema_evening.jpg",
+      "ar": {
+        "title": "صبحية الألعاب الشعبية",
+        "date": "موسم 2026/2027",
+        "location": "دار الشباب الضحى",
+        "desc": "إحياء الموروث الثقافي غير المادي وتعزيز الصداقة والتعاون واللعب النظيف بين الأطفال.",
+        "details": "مبادرة لإحياء الألعاب الشعبية المغربية الأصيلة وترسيخ روح التنافس الإيجابي."
+      },
+      "fr": {
+        "title": "Matinée des jeux traditionnels",
+        "date": "Saison 2026/2027",
+        "location": "Dar Chabab Doha",
+        "desc": "Valorisation du patrimoine culturel immatériel à travers des jeux populaires marocains.",
+        "details": "Un moment convivial favorisant le fair-play, l'amitié et la transmission intergénérationnelle."
+      }
+    },
+    {
+      "category": "national",
+      "image": "assets/photos/act04_school_courtyard.jpg",
+      "ar": {
+        "title": "شراكة مدرسة «المنظر الجميل»",
+        "date": "أكتوبر 2026",
+        "location": "مدرسة المنظر الجميل – مراكش",
+        "desc": "أمسية تربوية وترفيهية للانفتاح على المحيط المدرسي جمعت التنشيط الجماعي وورشات التلوين.",
+        "details": "تعزيز الشراكة مع المؤسسات التعليمية عبر التنشيط بالساحة وورشات الرسم داخل الأقسام."
+      },
+      "fr": {
+        "title": "Partenariat avec l'école « Al Mandar Al Jamil »",
+        "date": "Octobre 2026",
+        "location": "École Al Mandar Al Jamil – Marrakech",
+        "desc": "Après-midi éducatif et récréatif associant animations de cour et ateliers de coloriage.",
+        "details": "Une action d'ouverture sur le milieu scolaire renforçant les liens avec les établissements partenaires."
+      }
+    },
+    {
+      "category": "national",
+      "image": "assets/photos/act08_unity_quiz_jury.jpg",
+      "ar": {
+        "title": "مسابقة ثقافية بمناسبة عيد الوحدة",
+        "date": "25 أكتوبر 2026",
+        "location": "دار الشباب الضحى",
+        "desc": "تعميق الوعي الوطني وتنمية روح البحث والتنافس الإيجابي بين الفرق المشاركة بإشراف لجنة التحكيم.",
+        "details": "مسابقة ثقافية وطنية بمشاركة فرق متميزة مثل فريق أسود الأطلس تحت إشراف أطر الفرع."
+      },
+      "fr": {
+        "title": "Concours culturel — Fête de l'Unité",
+        "date": "25 octobre 2026",
+        "location": "Dar Chabab Doha",
+        "desc": "Stimuler la recherche, la culture générale et l'esprit patriotique entre équipes de jeunes.",
+        "details": "Compétition encadrée par un jury d'animateurs de la section Ménara."
+      }
+    },
+    {
+      "category": "national",
+      "image": "assets/photos/act11_clean_group.jpg",
+      "ar": {
+        "title": "حملة نظافة بمناسبة المسيرة الخضراء (51)",
+        "date": "نونبر 2026",
+        "location": "مرافق وقاعات دار الشباب الضحى",
+        "desc": "حملة شاملة بشراكة مع إدارة دار الشباب لترسيخ ثقافة النظافة والمحافظة على الممتلكات العمومية.",
+        "details": "مشاركة جماعية للأطفال واليافعين والأطر في تنظيف وصيانة مرافق وقاعات المؤسسة."
+      },
+      "fr": {
+        "title": "Campagne de propreté — 51e Marche Verte",
+        "date": "Novembre 2026",
+        "location": "Locaux de Dar Chabab Doha",
+        "desc": "Action citoyenne en partenariat avec la direction pour sensibiliser au respect du bien commun.",
+        "details": "Mobilisation collective des jeunes et des cadres pour l'entretien de toutes les salles."
+      }
+    },
+    {
+      "category": "national",
+      "image": "assets/photos/act13_solidarity_meals.jpg",
+      "ar": {
+        "title": "حملة تضامنية لفائدة المشردين",
+        "date": "موسم 2026/2027",
+        "location": "مقاطعة المنارة – مراكش",
+        "desc": "تجهيز وتوزيع وجبات غذائية وأكياس تضامنية لترسيخ قيم الرحمة والتكافل وحفظ الكرامة الإنسانية.",
+        "details": "انخراط اليافعين واليافعات بروح من المسؤولية في إعداد وتعبئة وتوزيع الوجبات التضامنية."
+      },
+      "fr": {
+        "title": "Campagne solidaire pour les sans-abri",
+        "date": "Saison 2026/2027",
+        "location": "Arrondissement Ménara – Marrakech",
+        "desc": "Préparation et distribution de repas solidaires dans le respect de la dignité humaine.",
+        "details": "Une initiative humanitaire engageant concrètement les jeunes dans l'action sociale."
+      }
+    },
+    {
+      "category": "national",
+      "image": "assets/photos/solidarity.jpg",
+      "ar": {
+        "title": "زيارة تضامنية إلى دار الأطفال باب أغمات",
+        "date": "موسم 2026/2027",
+        "location": "دار الأطفال باب أغمات – مراكش",
+        "desc": "فقرات تربوية وترفيهية وإبداعية لرسم البسمة على وجوه الأطفال وترسيخ قيم التآخي.",
+        "details": "مبادرة إنسانية بتنسيق مع الأطر والمتطوعين والشركاء لزرع الفرح والتضامن."
+      },
+      "fr": {
+        "title": "Visite solidaire — Dar Al Atfal Bab Aghmat",
+        "date": "Saison 2026/2027",
+        "location": "Bab Aghmat – Marrakech",
+        "desc": "Animations éducatives, récréatives et créatives pour apporter joie et fraternité aux enfants.",
+        "details": "Action menée grâce à la mobilisation conjointe des animateurs, bénévoles et partenaires."
+      }
+    },
+    {
+      "category": "science",
+      "image": "assets/photos/act12_science_lab.jpg",
+      "ar": {
+        "title": "مختبر العلماء الصغار",
+        "date": "موسم 2026/2027",
+        "location": "دار الشباب الضحى",
+        "desc": "تجارب علمية تطبيقية في السوائل والمحاليل لتنمية الفضول والاستكشاف والعمل الجماعي.",
+        "details": "بيئة عملية لطرح الأسئلة وإنجاز تجارب تطبيقية ضمن مجموعات تعاونية."
+      },
+      "fr": {
+        "title": "Laboratoire des Petits Scientifiques",
+        "date": "Saison 2026/2027",
+        "location": "Dar Chabab Doha",
+        "desc": "Expériences pratiques sur les liquides et solutions pour stimuler curiosité et esprit scientifique.",
+        "details": "Approche expérimentale collaborative rendant la science accessible et captivante."
+      }
+    },
+    {
+      "category": "science",
+      "image": "assets/photos/hero.jpg",
+      "ar": {
+        "title": "نشاط «المهندس الصغير»",
+        "date": "موسم 2026/2027",
+        "location": "دار الشباب الضحى",
+        "desc": "تحديات بناء وتصميم مصغّرة تنمي التفكير الهندسي والتخطيط وتحويل الأفكار إلى منجزات ملموسة.",
+        "details": "يكمل هذا النشاط المسار العلمي لـ«مختبر العلماء الصغار» عبر تحديات هندسية وتصميمية."
+      },
+      "fr": {
+        "title": "Activité « Petit Ingénieur »",
+        "date": "Saison 2026/2027",
+        "location": "Dar Chabab Doha",
+        "desc": "Défis de construction et de conception encourageant la logique d'ingénierie et la créativité.",
+        "details": "Prolongement pratique du laboratoire scientifique pour passer de l'idée au prototype."
+      }
+    },
+    {
+      "category": "science",
+      "image": "assets/photos/act08_unity_quiz_hall.jpg",
+      "ar": {
+        "title": "برلمان طفل الإبداعات",
+        "date": "موسم 2026/2027",
+        "location": "دار الشباب الضحى",
+        "desc": "محاكاة برلمانية وديمقراطية تدرب الأطفال على الحوار والتصويت والقيادة وتحمل المسؤولية.",
+        "details": "فضاء ديمقراطي يتيح للأطفال التعبير عن آرائهم وتعلّم مبادئ الانتخابات والمواطنة الفاعلة."
+      },
+      "fr": {
+        "title": "Parlement de l'Enfant Al-Ibdaat",
+        "date": "Saison 2026/2027",
+        "location": "Dar Chabab Doha",
+        "desc": "Simulation parlementaire formant les enfants au débat, au vote et au leadership citoyen.",
+        "details": "Apprentissage concret de la démocratie participative dans un climat de respect mutuel."
+      }
+    },
+    {
+      "category": "science",
+      "image": "assets/photos/training.jpg",
+      "ar": {
+        "title": "الأيام التكوينية للأطر والمنشطين",
+        "date": "موسم 2026/2027",
+        "location": "دار الشباب الضحى",
+        "desc": "عروض وورشات تطبيقية في تقنيات التنشيط التربوي وبيداغوجية الأناشيد لتأهيل الأطر الشابة.",
+        "details": "تكوين عملي يرفع جاهزية الأطر والمنشطين تحت شعار «معاً من أجل تأطير تربوي هادف»."
+      },
+      "fr": {
+        "title": "Journées de formation des cadres",
+        "date": "Saison 2026/2027",
+        "location": "Dar Chabab Doha",
+        "desc": "Séminaires et ateliers pratiques sur les techniques d'animation et la pédagogie du chant.",
+        "details": "Renforcement des compétences des jeunes éducateurs et animateurs bénévoles."
+      }
+    },
+    {
+      "category": "camp",
+      "image": "assets/photos/menara.jpg",
+      "ar": {
+        "title": "مخيم القرب المختلط (3 أيام)",
+        "date": "برنامج 3 أيام",
+        "location": "دار الشباب الضحى – أبواب مراكش",
+        "desc": "تجربة تخييم تربوية داخل الحي تشمل ورشات الرسم، المسرح، الإعلاميات، السوروبان، الأوريغامي والرياضة.",
+        "details": "ثلاثة أيام متكاملة تجمع بين الإبداع الفني والرياضي والتكنولوجي والحساب الذهني."
+      },
+      "fr": {
+        "title": "Camp de proximité mixte (3 jours)",
+        "date": "Programme de 3 jours",
+        "location": "Dar Chabab Doha – Abwab Marrakech",
+        "desc": "Expérience de camp urbain mêlant dessin, théâtre, informatique, soroban, origami et sport.",
+        "details": "Trois journées riches et équilibrées au cœur du quartier pour les enfants."
+      }
+    }
+  ],
+  "gallery": [
+    { "category": "art", "wide": true, "src": "assets/photos/hero_group_real.jpg", "ar": { "title": "الصورة الجماعية الرسمية لفرع المنارة مراكش", "date": "2026", "desc": "أطفال وأطر جمعية الإبداعات (A.C.E.E.C.D.S) داخل مقر دار الشباب الضحى." }, "fr": { "title": "Photo officielle de la section Ménara Marrakech", "date": "2026", "desc": "Enfants et cadres de l'A.C.E.E.C.D.S à Dar Chabab Doha." } },
+    { "category": "art", "src": "assets/photos/act01_opening_audience.jpg", "ar": { "title": "حضور الأسر والأطفال", "date": "أكتوبر 2026", "desc": "أجواء أسرية دافئة خلال حفل الافتتاح بدار الشباب الضحى." }, "fr": { "title": "Présence des familles et enfants", "date": "Octobre 2026", "desc": "Ambiance chaleureuse lors de l'ouverture de la saison." } },
+    { "category": "art", "src": "assets/photos/act02_beads_workshop.jpg", "ar": { "title": "ورشة العقيق", "date": "أكتوبر 2026", "desc": "إبداعات يدوية متميزة وتناسق للألوان بإشراف مؤطرات الفرع." }, "fr": { "title": "Atelier de perles", "date": "Octobre 2026", "desc": "Créations artisanales et harmonie des couleurs." } },
+    { "category": "kids", "wide": true, "src": "assets/photos/act03_fun_morning_group.jpg", "ar": { "title": "الصبيحة الترفيهية للأطفال", "date": "11 أكتوبر 2026", "desc": "لقطة جماعية مع الأطفال والأطر والشخصيات الكرتونية." }, "fr": { "title": "Matinée récréative", "date": "11 octobre 2026", "desc": "Photo collective avec les enfants et les mascottes." } },
+    { "category": "national", "src": "assets/photos/act04_school_courtyard.jpg", "ar": { "title": "شراكة مدرسة المنظر الجميل", "date": "أكتوبر 2026", "desc": "تنشيط جماعي حماسي بساحة المدرسة بمراكش." }, "fr": { "title": "École Al Mandar Al Jamil", "date": "Octobre 2026", "desc": "Animation collective dans la cour de l'école." } },
+    { "category": "national", "src": "assets/photos/act04_school_smiles.jpg", "ar": { "title": "ورشات التلوين بالمدرسة", "date": "أكتوبر 2026", "desc": "مواكبة تربوية وإدماج إيجابي للتلاميذ داخل الأقسام." }, "fr": { "title": "Ateliers de coloriage", "date": "Octobre 2026", "desc": "Accompagnement éducatif en classe." } },
+    { "category": "art", "src": "assets/photos/act05_reading_room.jpg", "ar": { "title": "«دار الشباب تقرأ»", "date": "أكتوبر 2026", "desc": "باقة متنوعة من القصص والكتب لتحبيب القراءة للناشئة." }, "fr": { "title": "« Dar Chabab lit »", "date": "Octobre 2026", "desc": "Sélection de contes et de livres pour la jeunesse." } },
+    { "category": "kids", "src": "assets/photos/act06_snail_game.jpg", "ar": { "title": "لعبة الحلزون", "date": "18 أكتوبر 2026", "desc": "نشاط تفاعلي وحركي بالساحة الخارجية لدار الشباب." }, "fr": { "title": "Jeu de l'Escargot", "date": "18 octobre 2026", "desc": "Parcours ludique et interactif en plein air." } },
+    { "category": "art", "src": "assets/photos/act07_coloring.jpg", "ar": { "title": "التعبير بالألوان", "date": "أكتوبر 2026", "desc": "أجواء هادئة وإبداع بصري حر للأطفال." }, "fr": { "title": "Expression par les couleurs", "date": "Octobre 2026", "desc": "Créativité visuelle et concentration." } },
+    { "category": "national", "src": "assets/photos/act08_unity_quiz_jury.jpg", "ar": { "title": "مسابقة عيد الوحدة", "date": "25 أكتوبر 2026", "desc": "لجنة التحكيم والتنقيط بإشراف أطر فرع المنارة." }, "fr": { "title": "Concours Fête de l'Unité", "date": "25 octobre 2026", "desc": "Jury et évaluation des équipes participantes." } },
+    { "category": "kids", "src": "assets/photos/act09_cinema_evening.jpg", "ar": { "title": "أمسية الفيلم التربوي", "date": "أكتوبر 2026", "desc": "اندماج الأطفال في متابعة العرض السينمائي التربوي." }, "fr": { "title": "Soirée ciné éducatif", "date": "Octobre 2026", "desc": "Projection suivie d'échanges pédagogiques." } },
+    { "category": "kids", "src": "assets/photos/act10_indoor_games.jpg", "ar": { "title": "ورشة الألعاب الداخلية", "date": "2 نونبر 2026", "desc": "تحديات جماعية داخل الحلقات الملونة لتنمية التعاون." }, "fr": { "title": "Jeux intérieurs", "date": "2 novembre 2026", "desc": "Défis moteurs et esprit d'équipe." } },
+    { "category": "national", "src": "assets/photos/act11_clean_group.jpg", "ar": { "title": "حملة نظافة المسيرة الخضراء", "date": "نونبر 2026", "desc": "صورة جماعية للمشاركين بمدخل دار الشباب الضحى." }, "fr": { "title": "Campagne Marche Verte", "date": "Novembre 2026", "desc": "Équipe mobilisée devant Dar Chabab Doha." } },
+    { "category": "science", "src": "assets/photos/act12_science_lab.jpg", "ar": { "title": "مختبر العلماء الصغار", "date": "موسم 2026/2027", "desc": "تجارب علمية تطبيقية في السوائل والمحاليل." }, "fr": { "title": "Labo des Petits Scientifiques", "date": "Saison 2026/2027", "desc": "Expériences pratiques et découverte scientifique." } },
+    { "category": "national", "wide": true, "src": "assets/photos/act13_solidarity_meals.jpg", "ar": { "title": "الحملة التضامنية للمشردين", "date": "موسم 2026/2027", "desc": "تجهيز علب الوجبات الغذائية والأكياس التضامنية." }, "fr": { "title": "Action solidaire", "date": "Saison 2026/2027", "desc": "Préparation des paniers-repas solidaires." } },
+    { "category": "art", "wide": true, "src": "assets/photos/act01_opening_stage.jpg", "ar": { "title": "افتتاح الموسم التربوي 2026/2027", "date": "أكتوبر 2026", "desc": "تقديم فقرات الجلسة الافتتاحية بفرع المنارة مراكش." }, "fr": { "title": "Cérémonie d'ouverture 2026/2027", "date": "Octobre 2026", "desc": "Présentation du programme annuel de la section." } }
+  ]
+}
